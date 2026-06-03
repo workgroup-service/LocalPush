@@ -1,4 +1,5 @@
 venv/
 build/
+.build/
 dist/
 LocalPushHost.spec
